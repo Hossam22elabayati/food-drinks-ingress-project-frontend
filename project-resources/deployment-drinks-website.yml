@@ -1,0 +1,26 @@
+apiVersion: apps/v1 
+kind: Deployment
+metadata: 
+  name: drinks-website
+  labels: 
+    env: poc
+spec: 
+  replicas: 2 
+  selector:
+    matchLabels: 
+      color: red-drinks
+  template:
+    metadata: 
+      name: drinks-web
+      labels: 
+        color: red-drinks
+    spec: 
+      containers: 
+      - name: drinks-web-cont
+        image: hossam22elabayati/drinks-website:v1.0
+        imagePullPolicy: Always
+        ports: 
+        - containerPort: 80 
+      imagePullSecrets: 
+      - name: dockerhub-secret
+  

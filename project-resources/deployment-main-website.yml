@@ -1,0 +1,26 @@
+apiVersion: apps/v1 
+kind: Deployment
+metadata: 
+  name: main-website
+  labels: 
+    env: poc
+spec: 
+  replicas: 2 
+  selector:  
+    matchLabels: 
+      color: red-main
+  template:
+    metadata: 
+      name: main-web
+      labels: 
+        color: red-main
+    spec: 
+      containers: 
+      - name: main-web-cont
+        image: hossam22elabayati/main-website:v1.0
+        imagePullPolicy: Always
+        ports: 
+        - containerPort: 80 
+      imagePullSecrets: 
+      - name: dockerhub-secret
+  

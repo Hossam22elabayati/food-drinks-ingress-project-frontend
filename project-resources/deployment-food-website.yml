@@ -1,0 +1,26 @@
+apiVersion: apps/v1 
+kind: Deployment
+metadata: 
+  name: food-website
+  labels: 
+    env: poc
+spec: 
+  replicas: 2 
+  selector:
+    matchLabels: 
+      color: red-food
+  template:
+    metadata: 
+      name: food-web
+      labels: 
+        color: red-food
+    spec: 
+      containers: 
+      - name: food-web-cont
+        image: hossam22elabayati/food-website:v1.0
+        imagePullPolicy: Always
+        ports: 
+        - containerPort: 80 
+      imagePullSecrets: 
+      - name: dockerhub-secret
+  

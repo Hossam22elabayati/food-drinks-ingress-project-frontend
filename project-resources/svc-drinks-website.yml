@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: drinks-website-svc
+  labels: 
+    env: poc 
+spec:
+  type: ClusterIP
+  selector:
+    color: red-drinks
+
+  ports:
+    - name: http
+      protocol: TCP
+      port: 8080
+      targetPort: 80

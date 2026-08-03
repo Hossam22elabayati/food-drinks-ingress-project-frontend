@@ -1,0 +1,54 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: websites-ingress
+  namespace: default
+  labels:
+    env: poc
+
+spec:
+  ingressClassName: nginx
+
+  # Used when the hostname does not match any rule.
+  defaultBackend:
+    service:
+      name: main-website-svc
+      port:
+        number: 8080
+
+  rules:
+    # Main website
+    - host: www.hossam.corp
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: main-website-svc
+                port:
+                  number: 8080
+
+    # Food website
+    - host: food.hossam.corp
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: food-website-svc
+                port:
+                  number: 8080
+
+    # Drinks website
+    - host: drinks.hossam.corp
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: drinks-website-svc
+                port:
+                  number: 8080
