@@ -1,4 +1,5 @@
 # food-drinks-ingress-project-frontend
+
 # Step 1: Build and Push Docker Images
 
 This guide covers building the three frontend site images (`main-website`, `food-website`, `drinks-website`) and pushing them to Docker Hub, so anyone cloning this repo can reproduce the same images.
@@ -17,17 +18,32 @@ You'll be prompted for your Docker Hub username and password (or access token).
 
 ## Repo Layout
 
-Each site lives in its own folder with its own `Dockerfile` and static content:
+Each site lives in its own folder with its own `Dockerfile`, static assets, and code:
 
 ```
-k8s-ingress-demo/
-├── default-site/
+web-app-build-image/
+├── default-website/
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   ├── js/
+│   │   └── app.js
 │   ├── index.html
 │   └── Dockerfile
-├── food-site/
+├── simple-front-end-website-display-drinks/
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   ├── js/
+│   │   └── app.js
 │   ├── index.html
 │   └── Dockerfile
-└── drinks-site/
+└── Simple-front-end-website-display-food/
+    ├── css/
+    │   └── style.css
+    ├── images/
+    ├── js/
+    │   └── app.js
     ├── index.html
     └── Dockerfile
 ```
@@ -37,13 +53,13 @@ k8s-ingress-demo/
 Run each build command from **inside the folder that contains the corresponding `Dockerfile`**. The trailing `.` tells Docker to use the current directory as the build context.
 
 ```bash
-# from inside default-site/
+# from inside default-website/
 docker build -t hossam22elabayati/main-website:v1.0 .
 
-# from inside drinks-site/
+# from inside simple-front-end-website-display-drinks/
 docker build -t hossam22elabayati/drinks-website:v1.0 .
 
-# from inside food-site/
+# from inside Simple-front-end-website-display-food/
 docker build -t hossam22elabayati/food-website:v1.0 .
 ```
 
