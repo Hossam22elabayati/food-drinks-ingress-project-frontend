@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Fresh drinks, smoothies, and café favorites — order online or visit us today." />
+  <title>FreshSip Drinks — Daily Specials</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top">Fresh<span>Sip</span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="#specials">Specials</a>
+        <a href="#ads">Drink ads</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div id="mobile-nav" class="mobile-nav" hidden>
+      <a href="#specials">Specials</a>
+      <a href="#ads">Drink ads</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Drinks service · Path-ready static site</p>
+          <h1>Sip something great. Stay refreshed.</h1>
+          <p class="lead">Browse today’s drink ads — coffee, juices, sodas, and mocktails poured fresh all day.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#ads">View drink ads</a>
+            <a class="btn btn-ghost" href="#specials">See specials</a>
+          </div>
+        </div>
+        <figure class="hero-visual">
+          <img src="images/hero-drinks.svg" alt="Assorted colorful beverages with ice and fruit" width="480" height="360" />
+        </figure>
+      </div>
+    </section>
+
+    <section id="specials" class="specials">
+      <div class="container">
+        <h2>Today’s specials</h2>
+        <p class="section-intro">Limited-time offers — tap a card to highlight your pick.</p>
+        <ul class="specials-strip" role="list">
+          <li><strong>2 for $8</strong> any large iced coffee until 3 PM</li>
+          <li><strong>Free upgrade</strong> to size L on fresh juices</li>
+          <li><strong>New</strong> citrus mocktail — Sunset Mojito</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="ads" class="ads">
+      <div class="container">
+        <div class="section-head">
+          <h2>Featured drink ads</h2>
+          <label class="filter-label">
+            <span class="visually-hidden">Filter by category</span>
+            <select id="category-filter" aria-label="Filter drink ads by category">
+              <option value="all">All categories</option>
+              <option value="coffee">Coffee</option>
+              <option value="juice">Juice &amp; smoothies</option>
+              <option value="soft">Soft drinks</option>
+              <option value="mocktail">Mocktails</option>
+            </select>
+          </label>
+        </div>
+        <div class="ads-grid" id="ads-grid">
+          <article class="ad-card" data-category="coffee">
+            <img src="images/ad-latte.svg" alt="Iced latte with milk swirl" width="400" height="280" loading="lazy" />
+            <div class="ad-body">
+              <span class="tag">Coffee</span>
+              <h3>Vanilla Iced Latte</h3>
+              <p>Espresso, cold milk, vanilla bean syrup — served over crystal ice.</p>
+              <p class="price"><span class="was">$5.50</span> $4.75</p>
+              <button type="button" class="btn btn-small ad-cta">Order now</button>
+            </div>
+          </article>
+          <article class="ad-card" data-category="coffee">
+            <img src="images/ad-espresso.svg" alt="Double espresso in a small cup" width="400" height="280" loading="lazy" />
+            <div class="ad-body">
+              <span class="tag">Coffee</span>
+              <h3>Double Espresso</h3>
+              <p>Rich arabica pull — bold crema, perfect solo or as a base.</p>
+              <p class="price">$3.25</p>
+              <button type="button" class="btn btn-small ad-cta">Order now</button>
+            </div>
+          </article>
+          <article class="ad-card" data-category="juice">
+            <img src="images/ad-juice.svg" alt="Fresh orange juice in a glass" width="400" height="280" loading="lazy" />
+            <div class="ad-body">
+              <span class="tag">Juice</span>
+              <h3>Sunrise Orange Press</h3>
+              <p>Cold-pressed Valencia oranges — no added sugar, 12 oz.</p>
+              <p class="price">$4.50</p>
+              <button type="button" class="btn btn-small ad-cta">Order now</button>
+            </div>
+          </article>
+          <article class="ad-card" data-category="juice">
+            <img src="images/ad-smoothie.svg" alt="Green smoothie with berries" width="400" height="280" loading="lazy" />
+            <div class="ad-body">
+              <span class="tag">Juice</span>
+              <h3>Green Glow Smoothie</h3>
+              <p>Spinach, banana, mango, coconut water — blended to order.</p>
+              <p class="price"><span class="was">$7.00</span> $6.25</p>
+              <button type="button" class="btn btn-small ad-cta">Order now</button>
+            </div>
+          </article>
+          <article class="ad-card" data-category="soft">
+            <img src="images/ad-cola.svg" alt="Chilled cola with ice cubes" width="400" height="280" loading="lazy" />
+            <div class="ad-body">
+              <span class="tag">Soft drink</span>
+              <h3>Classic Cola Chill</h3>
+              <p>Ice-cold fountain pour — regular or zero, 16 oz cup.</p>
+              <p class="price">$2.75</p>
+              <button type="button" class="btn btn-small ad-cta">Order now</button>
+            </div>
+          </article>
+          <article class="ad-card" data-category="mocktail">
+            <img src="images/ad-mojito.svg" alt="Mint mojito mocktail with lime" width="400" height="280" loading="lazy" />
+            <div class="ad-body">
+              <span class="tag">Mocktail</span>
+              <h3>Sunset Mojito</h3>
+              <p>Lime, mint, sparkling water, touch of grenadine — alcohol-free.</p>
+              <p class="price">$5.95</p>
+              <button type="button" class="btn btn-small ad-cta">Order now</button>
+            </div>
+          </article>
+        </div>
+        <p id="filter-empty" class="filter-empty" hidden>No ads in this category right now. Try &quot;All categories&quot;.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container contact-box">
+        <h2>Visit or call</h2>
+        <p>Open daily 8:00 – 22:00 · 123 Market Street · Bar &amp; juice counter</p>
+        <p><a href="tel:+15550102031">+1 (555) 010-2031</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> FreshSip Drinks — static frontend for ingress path <code>/drinks</code></p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

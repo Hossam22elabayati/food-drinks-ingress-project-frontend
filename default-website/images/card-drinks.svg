@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img">
+  <defs>
+    <linearGradient id="d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d3a52"/>
+      <stop offset="100%" stop-color="#0c0f14"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#d)"/>
+  <text x="24" y="36" fill="#2eb8e8" font-family="system-ui,sans-serif" font-size="14" font-weight="700">DRINK ADS</text>
+  <rect x="120" y="55" width="80" height="110" rx="12" fill="#eceff1"/>
+  <rect x="130" y="70" width="60" height="70" rx="8" fill="#1a7fb8"/>
+  <circle cx="145" cy="95" r="6" fill="#fff" opacity="0.65"/>
+  <circle cx="165" cy="110" r="5" fill="#fff" opacity="0.5"/>
+  <rect x="24" y="160" width="120" height="8" rx="4" fill="#2eb8e8" opacity="0.5"/>
+  <rect x="24" y="174" width="80" height="6" rx="3" fill="#fff" opacity="0.15"/>
+</svg>

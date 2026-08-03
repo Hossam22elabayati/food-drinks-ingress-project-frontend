@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Fresh food deals and daily specials — order online or visit us today." />
+  <title>FreshBite Food — Daily Specials</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top">Fresh<span>Bite</span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="#specials">Specials</a>
+        <a href="#ads">Menu ads</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div id="mobile-nav" class="mobile-nav" hidden>
+      <a href="#specials">Specials</a>
+      <a href="#ads">Menu ads</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Food service · Path-ready static site</p>
+          <h1>Real food. Real deals. Delivered hot.</h1>
+          <p class="lead">Browse today’s featured ads — burgers, bowls, and bakery picks updated every morning.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#ads">View food ads</a>
+            <a class="btn btn-ghost" href="#specials">See specials</a>
+          </div>
+        </div>
+        <figure class="hero-visual">
+          <img src="images/hero-plate.svg" alt="Colorful plate with grilled food and vegetables" width="480" height="360" />
+        </figure>
+      </div>
+    </section>
+
+    <section id="specials" class="specials">
+      <div class="container">
+        <h2>Today’s specials</h2>
+        <p class="section-intro">Limited-time offers — tap a card to highlight your pick.</p>
+        <ul class="specials-strip" role="list">
+          <li><strong>20% off</strong> family combos until 8 PM</li>
+          <li><strong>Free delivery</strong> on orders over $35</li>
+          <li><strong>New</strong> plant-based bowls — try the Green Harvest</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="ads" class="ads">
+      <div class="container">
+        <div class="section-head">
+          <h2>Featured food ads</h2>
+          <label class="filter-label">
+            <span class="visually-hidden">Filter by category</span>
+            <select id="category-filter" aria-label="Filter food ads by category">
+              <option value="all">All categories</option>
+              <option value="mains">Mains</option>
+              <option value="healthy">Healthy</option>
+              <option value="asian">Asian</option>
+              <option value="sweet">Sweet</option>
+            </select>
+          </label>
+        </div>
+        <div class="ads-grid" id="ads-grid">
+          <article class="ad-card" data-category="mains">
+            <img src="images/ad-burger.svg" alt="Classic smash burger with fries" width="400" height="280" loading="lazy" />
+            <div class="ad-body">
+              <span class="tag">Mains</span>
+              <h3>Smash Burger Combo</h3>
+              <p>Double patty, aged cheddar, secret sauce — includes seasoned fries.</p>
+              <p class="price"><span class="was">$14.99</span> $11.99</p>
+              <button type="button" class="btn btn-small ad-cta">Order now</button>
+            </div>
+          </article>
+          <article class="ad-card" data-category="mains">
+            <img src="images/ad-pizza.svg" alt="Wood-fired margherita pizza" width="400" height="280" loading="lazy" />
+            <div class="ad-body">
+              <span class="tag">Mains</span>
+              <h3>Wood-Fired Margherita</h3>
+              <p>San Marzano tomato, fresh mozzarella, basil — 12&quot; hand-stretched.</p>
+              <p class="price">$13.50</p>
+              <button type="button" class="btn btn-small ad-cta">Order now</button>
+            </div>
+          </article>
+          <article class="ad-card" data-category="healthy">
+            <img src="images/ad-salad.svg" alt="Harvest grain bowl with greens" width="400" height="280" loading="lazy" />
+            <div class="ad-body">
+              <span class="tag">Healthy</span>
+              <h3>Green Harvest Bowl</h3>
+              <p>Quinoa, roasted chickpeas, avocado, lemon-tahini drizzle.</p>
+              <p class="price">$12.25</p>
+              <button type="button" class="btn btn-small ad-cta">Order now</button>
+            </div>
+          </article>
+          <article class="ad-card" data-category="asian">
+            <img src="images/ad-sushi.svg" alt="Assorted sushi rolls platter" width="400" height="280" loading="lazy" />
+            <div class="ad-body">
+              <span class="tag">Asian</span>
+              <h3>Chef’s Sushi Platter</h3>
+              <p>18 pieces — salmon, tuna, cucumber maki, plus miso soup.</p>
+              <p class="price"><span class="was">$28.00</span> $24.00</p>
+              <button type="button" class="btn btn-small ad-cta">Order now</button>
+            </div>
+          </article>
+          <article class="ad-card" data-category="sweet">
+            <img src="images/ad-dessert.svg" alt="Chocolate layer cake slice" width="400" height="280" loading="lazy" />
+            <div class="ad-body">
+              <span class="tag">Sweet</span>
+              <h3>Midnight Choco Slice</h3>
+              <p>Dark ganache, espresso cream — perfect with our house blend coffee.</p>
+              <p class="price">$6.50</p>
+              <button type="button" class="btn btn-small ad-cta">Order now</button>
+            </div>
+          </article>
+          <article class="ad-card" data-category="mains">
+            <img src="images/ad-pasta.svg" alt="Creamy pasta with herbs" width="400" height="280" loading="lazy" />
+            <div class="ad-body">
+              <span class="tag">Mains</span>
+              <h3>Truffle Cream Pasta</h3>
+              <p>Fettuccine, wild mushrooms, parmesan — lunch favorite.</p>
+              <p class="price">$15.75</p>
+              <button type="button" class="btn btn-small ad-cta">Order now</button>
+            </div>
+          </article>
+        </div>
+        <p id="filter-empty" class="filter-empty" hidden>No ads in this category right now. Try &quot;All categories&quot;.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container contact-box">
+        <h2>Visit or call</h2>
+        <p>Open daily 11:00 – 23:00 · 123 Market Street</p>
+        <p><a href="tel:+15550102030">+1 (555) 010-2030</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> FreshBite Food — static frontend for ingress path <code>/food</code></p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
